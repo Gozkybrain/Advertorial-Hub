@@ -1,263 +1,81 @@
-# Advertorial Hub — Activity Map Breakdown
+# Adv Community Code of Conduct
 
-**Pre-Launch Start:** June 20  
-**Launch Date:** July 20  
-**6-Month Horizon:** July 20 → January 20  
-**Targets:** 1k members at launch → 5k total by December. 20k posts, 2k stores, 20k products on the platform.
+Welcome to Adv. This is your place to sell, advertise, and connect with shoppers. This guide walks you through how everything works, from signing up to making your first sale. It's written for you, not for developers, so there's no technical jargon or behind-the-scenes secrets here.
 
----
+## 1. Creating Your Account
 
-## Phase 1: Pre-Launch (June 20 → July 19)
+You can sign up with your email address or your phone number. Just pick the one you use most.
 
-### Goal
-Build waitlist, onboard early creators and store owners, gather content inventory through creator team.
+- **Email signup:** Enter your email, create a password, and confirm your account through the verification link we send to your inbox.
+- **Phone signup:** Enter your phone number and follow the verification steps to confirm it's really you.
 
+Once you're verified, you're ready to start using Adv.
 
-### Creator Team Setup
+## 2. Setting Up Your Profile
 
-| Detail | Value |
-|---|---|
-| Total creators | 7 |
-| Lagos | 3 creators |
-| East (Imo, Anambra, Enugu, Abia) | 4 creators spread across states |
-| Face videos per creator per week | 3 |
-| Graphics per creator per week | 4 |
-| **Total weekly output** | **21 face videos + 28 graphics** |
+Your profile is your shopper-facing identity. Make it friendly and trustworthy.
 
-### Creator Content Pipeline
+- Add your name and a short bio so buyers know who you are.
+- Upload a display picture (DP). A clear photo of you or your brand logo works best.
+- Keep your contact details up to date so customers can reach you when they need to.
 
-| Activity | Strategy | Target |
-|---|---|---|
-| Brief creators | Teach them the Advertorial Hub value prop — how market vendors and small businesses can sell online through advertorials. | All 7 creators aligned |
-| Face videos (3/creator/week) | Product demos, store walkthroughs, market testimonial-style clips, "why digital selling matters" | 21 videos/week |
-| Graphics (4/creator/week) | Promotional graphics for stores, product highlights, social shareables | 28 graphics/week |
-| Content distribution | Creators post on their own channels + Advertorial Hub reposts. Tag market partners. | Compounding reach |
+## 3. Setting Up Your Store
 
-### Awareness via Sarcastic Geeks Trybe Spaces
+Before you can list products, you need a store. Every seller gets one store.
 
-| Activity | Strategy |
-|---|---|
-| Guest appearances | Advertorial Hub team joins Sarcastic Geeks Trybe-hosted Twitter Spaces as speakers. Give talks on digital selling, content marketing for small businesses, why market vendors should be online. |
-| Frequency | 1–2 appearances per week in Sarcastic Geeks Spaces. |
-| Goal | Draw warm audience from Sarcastic Geeks community without hosting own Spaces. |
+- Give your store a name that reflects what you sell.
+- Add a short description and upload a store logo or banner image.
+- Your store gets its own page where shoppers can browse all your products in one place.
 
-### Partnerships
+## 4. Posting Products
 
-| Partner | Strategy |
-|---|---|
-| Sarcastic Geeks Trybe (Hello World) | Cross-promotion during Hello World's July 17 launch. Speaker slots in their Spaces. Joint campus tours. |
-| Alaba International Market (Lagos) | Onboard electronics/traders. Run a workshop on digital selling. Creator team captures content on-site. |
-| Ladipo Market (Lagos) | Onboard auto parts dealers. Show them how advertorials drive buyers. |
-| Major markets across 5 states (Imo, Anambra, Enugu, Abia, Lagos) | Visit market associations, demonstrate the platform, sign up store owners. Creator team documents everything. |
+Once your store is set up, you can start listing products.
 
-### Pre-Launch Targets
+### Adding a Product
+- Give your product a clear title and write a honest description.
+- Upload photos so shoppers can see what they're buying.
+- Set your price and choose how many units you have in stock.
+- Pick a category that fits your product.
 
-| Metric | Target |
-|---|---|
-| Early signups (members) | 300–500 by July 19 |
-| Stores created | 200+ |
-| Products listed | 2,000+ |
-| Partners onboarded | 5–7 |
-| Content bank (videos) | 80+ |
-| Content bank (graphics) | 100+ |
+### Waiting for Approval
+After you submit a product, it goes into review. Our team checks it to make sure it meets our guidelines. While it's pending:
 
-### Join Promo — 2 Months Free Starter Plan
+- Shoppers can't see or buy it yet.
+- You can still edit details like the price, description, or photos.
+- Once approved, your product goes live on your store and in public listings.
 
-| Detail | Value |
-|---|---|
-| Offer | All new users get 2 months free on the Starter plan (₦5,000 value) |
-| Claim limit | Once per user |
+### Editing and Managing Products
+You can update your listings anytime:
 
-**Pre-Launch Flow (June 20 → July 19)**
-- Users join the waitlist
-- They must wait until launch day (July 20) to claim their 2-month free starter plan
-- Claim opens when the platform goes live
+- **Change prices:** Update the price whenever you want. Shoppers will see the new price right away.
+- **Out of stock:** Mark a product as out of stock if you've sold everything. Shoppers won't be able to place orders until you restock it.
+- **Edit details:** Fix typos, swap photos, or update the description at any time.
+- **Delete:** Remove a product you no longer want to sell.
 
-**Post-Launch Flow (July 21 onward)**
-- New users register on the platform
-- They receive an email prompting them to claim their 2-month free starter plan
-- One claim per user, same as pre-launch users
+## 5. How Sales Work
 
-### Ads
+Whether someone is logged in or just browsing as a guest, here's how purchases are handled.
 
-| Activity | Budget |
-|---|---|
-| Run ads on best-performing creator videos targeting small business owners | ₦6,000 per run, split into 2–3 runs |
+### Logged-In Users
+When a logged-in shopper buys your product:
+
+- The order is saved to their account and linked to your store.
+- They can view their order history, track pending and completed orders, and cancel orders that haven't been fulfilled yet.
+- You'll see the sale reflected in your store's activity.
+
+### Guest Users
+Shoppers don't need an account to buy from you:
+
+- They can place an order by entering their name, email, phone, and state.
+- Their order is linked to a guest ID based on their contact details.
+- They can view and manage their orders through their guest cart page.
+- Guest orders appear in your store's sales just like any other order.
+
+### What Happens After a Sale
+- You'll be notified when someone buys from your store.
+- Fulfill the order as usual and mark it complete when you're done.
+- If a buyer cancels before you fulfill it, the order is automatically cancelled and the product goes back into your available stock.
 
 ---
 
-## Phase 2: Launch (July 20)
-
-### Goal
-1,000 members in 24 hours. Spike of posts, stores, and products.
-
-### Launch Day Activities
-
-| Activity | Strategy |
-|---|---|
-| Platform goes live | Open registration for all tiers |
-| Sarcastic Geeks cross-promotion | Hello World sends dedicated broadcast to their (now 1k+) waitlist — "Your partner Advertorial Hub is live — create your free store" |
-| Market partner blast | Alaba, Ladipo, and other market associations announce to their networks |
-| Referral mechanic | "Invite a business — both get 1 month free Pro" |
-| Content drop | Creators release 7+ coordinated videos and 10+ graphics across all channels simultaneously |
-| Sarcastic Geeks Space (guest spot) | Advertorial Hub lead appears as guest in Sarcastic Geeks launch-day Space — gives a talk, announces launch |
-
-### Launch Day Targets
-
-| Metric | Target |
-|---|---|
-| Members (signups) | 1,000 |
-| Stores created | 100+ |
-| Products listed | 1,000+ |
-| Social impressions | 500k+ |
-
----
-
-## Phase 3: Post-Launch (July 21 → December)
-
-### Goal
-Compound traffic. Grow to 5k members, 20k posts, 2k stores, 20k products.
-
-### Creator Team Output (Ongoing)
-
-| Metric | Weekly | Monthly | 6 Months |
-|---|---|---|---|
-| Face videos | 21 | 84 | ~500 |
-| Graphics | 28 | 112 | ~670 |
-| **Total content pieces** | **49** | **196** | **~1,170** |
-
-### Awareness Strategy
-
-| Activity | Cadence | Strategy |
-|---|---|---|
-| Guest on Sarcastic Geeks Spaces | 1–2x per week | Continue appearing as speakers. Rotate topics: store spotlights, market deep dives, success stories. |
-| Creator content drops | Daily | 7 creators posting consistently = daily presence across multiple channels. |
-| Market & campus tours | Per schedule | Joint tours with Hello World. Creator team documents and produces content from each visit. |
-
-### Market & Campus Tours (Joint with Hello World)
-
-| Activity | Strategy | Target |
-|---|---|---|
-| Visit Alaba, Ladipo, major markets across 5 states | Run physical onboarding. Help traders set up stores and list products on the spot. Creator team films testimonial videos. | 500+ new stores |
-| Visit universities (Imo, Anambra, Enugu, Abia, Lagos) | Joint session with Hello World — Hello World covers job-seeking, Advertorial Hub covers digital selling & content marketing. | 1,000+ new members |
-| Content from tours | Creator team turns each visit into videos + graphics. Feeds the weekly content pipeline. | 20+ episodes |
-
-### Compounding Traffic Strategy
-
-| Activity | Strategy |
-|---|---|
-| Store owners invite buyers | Each store owner shares their store link → buyers see the platform → some sign up as sellers. |
-| Product shares go viral | Each product listed is a shareable advertorial → drives traffic back. |
-| 20k products = 20k entry points | Every product is a potential first touchpoint for a new user. |
-| Market associations as multipliers | Onboard one market leader → they bring their entire network. |
-| Creator content = constant top-of-funnel | 49 pieces of content per week = daily discovery for new audiences. |
-
-### Product-Milestone Spikes
-
-| Milestone | Expected Bump |
-|---|---|
-| Analytics dashboard | 200–500 new members |
-| Multi-platform publishing | 300–500 new members |
-| Bulk product import tool | 500+ new products listed |
-| Mobile app launch | 500–1,000 new members |
-| Press / podcast coverage | 200–500 new members |
-
----
-
-## Summary: 6-Month Targets
-
-| Metric | Pre-Launch (Jun 20–Jul 19) | Launch (Jul 20) | Post-Launch (Jul 21–Dec) |
-|---|---|---|---|
-| Members | 300–500 | 1,000 | 5,000 |
-| Stores | 200 | 300+ | 2,000 |
-| Products | 2,000 | 3,000+ | 20,000 |
-| Posts (advertorials) | — | — | 20,000 |
-| Creators | 7 | 7 | 7+ (may expand) |
-| Content bank | 80+ videos, 100+ graphics | + launch day drop | ~500 videos, ~670 graphics |
-| Partners | 5–7 | 5–7 | 15–20 |
-
----
-
-## Cost Implication
-
-### 1. Creator Team (7)
-
-| Item | Rate | Duration | Total |
-|---|---|---|---|
-| 7 creators | ₦110,000/month each (incl. possible incentives) | 6 months | **₦4,620,000** |
-
-### 2. In-House Developer / Team Lead
-
-| Role | Rate | Duration | Total |
-|---|---|---|---|
-| Emergency maintenance, creator coordination, data analyst, ads manager, SEO | ₦500,000/month | 6 months | **₦3,000,000** |
-
-### 3. Graphics Designer
-
-| Item | Rate | Type | Total |
-|---|---|---|---|
-| 20 images | ₦100,000 | One-time (renewable) | **₦100,000** |
-
-### 4. Ads & External Platforms
-
-| Item | Rate | Frequency | Total (6 months) |
-|---|---|---|---|
-| Paid ads (10/week × ₦10,000) | ₦100,000/week | ~26 weeks | ₦2,600,000 |
-| Goviraa (content growth for non-selected pieces) | ₦20,000/week | ~26 weeks | ₦520,000 |
-| **Total** | | | **₦2,860,000** |
-
-### 5. Random Creator (Monthly)
-
-| Item | Rate | Frequency | Total |
-|---|---|---|---|
-| External creator (not on team) — paid to receive package, film unboxing video + story video about using Advertorial Hub | ₦30,000 + package cost | Once a month × 6 months | **₦180,000 + packages** |
-
-### 6. State Tours (Excluding Lagos)
-
-| Detail | Value |
-|---|---|
-| States covered | Imo, Anambra, Enugu, Abia |
-| Per-state budget | ₦250,000–₦300,000 |
-| Breakdown | 3 days stay (~₦40,000/night) + transportation + feeding + miscellaneous |
-| Merch | 10 branded polos per state to be shared during visits (40 total) |
-| Total (4 states) | **₦1,000,000–₦1,200,000 + polo cost** |
-
-> Lagos visit planned separately — different mode of transport, distance, costs TBD when time comes.
-
-### 7. Bouquet / Blockfest (Late October)
-
-| Detail | Value |
-|---|---|
-| Event | Bouquet with the team in Lagos, coincides with Blockfest |
-| Fundraising | Include a fundraising round among invited associates during the event |
-| Budget | TBD |
-
-### Summary
-
-| Category | Amount |
-|---|---|
-| Creators (7 × ₦110k × 6mo) | ₦4,620,000 |
-| Developer / Team Lead (₦500k × 6mo) | ₦3,000,000 |
-| Graphics Designer (one-time) | ₦100,000 |
-| Ads (₦100k/week × 26 weeks) | ₦2,600,000 |
-| Goviraa (₦20k/week × 26 weeks) | ₦520,000 |
-| Random Creators (₦30k × 6mo) | ₦180,000 |
-| State Tours (4 states + merch polos) | ₦1,000,000–₦1,200,000 |
-| **Subtotal** | **₦12,020,000–₦12,220,000** |
-| Packages for random creators | TBD |
-| Lagos tour / Blockfest | TBD |
-| Branded polos (40 pcs) | TBD |
-
----
-
-## Revenue Projection
-
-| Source | Calculation | Amount |
-|---|---|---|
-| Starter plan (2 months) | 2,000 stores × ₦5,000 | **₦10,000,000** |
-
-Campaign cost (~₦11.5M) is 86% covered by one cycle of starter plan alone. Renewals and higher-tier plans push well into profit.
-
----
-
-*Built by Sarcastic Geeks Trybe.*
+Thanks for being part of Adv. Sell honestly, treat shoppers with respect, and follow the rules so everyone has a great experience.
